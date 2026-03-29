@@ -1,0 +1,43 @@
+body{
+  text-align: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    align-items: center;      
+}
+.btn-container{
+    display: flex;
+    justify-content: center;
+}
+.btn{
+    width:150px;
+    height:150px;
+    border-radius: 20%;
+    border: 2px solid black;
+    margin: 2rem;
+}
+.red{
+    background-color: rgb(240, 81, 81);
+}
+.yellow{
+    background-color: rgb(222, 172, 74);
+}
+.purple {
+    background-color: rgb(231, 121, 231);
+}
+.green{
+    background-color: rgb(154, 226, 154);
+}
+.startbtn{
+    width: 100px;
+    height: 50px;
+    background-color: rgb(218, 148, 35);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+}
+.flash{
+    background-color: white;
+}
